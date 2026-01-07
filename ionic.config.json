@@ -1,0 +1,7 @@
+{
+  "name": "insta-learn-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
