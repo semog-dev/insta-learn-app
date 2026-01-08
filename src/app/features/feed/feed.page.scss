@@ -1,0 +1,43 @@
+.feed-swiper {
+  height: 100%;
+}
+
+.video-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: black;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 40px;
+  left: 16px;
+  right: 16px;
+
+  color: white;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.overlay h2 {
+  margin-bottom: 4px;
+}
+
+.overlay p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.sound-icon {
+  position: absolute;
+  top: 1.5rem;
+  right: 16px;
+  font-size: 28px;
+  color: white;
+}

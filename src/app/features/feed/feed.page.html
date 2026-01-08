@@ -1,0 +1,34 @@
+<swiper-container
+  #swiper
+  slides-per-view="1"
+  direction="vertical"
+  touch-release-on-edges="true"
+  resistance-ratio="0"
+  class="feed-swiper"
+>
+  @for (feedVideo of feedVideos(); track feedVideo.id) {
+  <swiper-slide>
+    <div class="video-slide">
+      <video
+        #videoPlayer
+        [src]="feedVideo.url"
+        loop
+        playsinline
+        preload="auto"
+        [muted]="soundEnabled"
+        (click)="enableSound(videoPlayer)"
+      ></video>
+
+      <ion-icon
+        [name]="soundEnabled ? 'volume-high' : 'volume-mute'"
+        class="sound-icon"
+      ></ion-icon>
+
+      <div class="overlay">
+        <h2>{{ feedVideo.title }}</h2>
+        <p>{{ feedVideo.description }}</p>
+      </div>
+    </div>
+  </swiper-slide>
+  }
+</swiper-container>
